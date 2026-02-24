@@ -1,24 +1,28 @@
-# Welcome to the Disaster Tweet Classification Wiki
+# Disaster Tweet Classification: Technical Documentation
 
-This repository hosts a **High-Precision NLP Pipeline** designed to classify disaster-related tweets using advanced machine learning techniques. This Wiki provides detailed technical insights into the project's architecture and implementation.
+Welcome to the central documentation hub for the **High-Precision NLP Pipeline**. This project is dedicated to the automated classification of disaster-related social media content using structured machine learning workflows.
 
-## 1. System Architecture
-The pipeline is designed with a modular approach, ensuring scalability and reproducibility. It consists of the following core components:
-* **Data Ingestion:** Automated loading of raw tweet datasets.
-* **Preprocessing Engine:** Text cleaning, noise reduction (URL/handle removal), and tokenization.
-* **Feature Engineering:** Implementation of TF-IDF and word embedding vectors to capture semantic meaning.
-* **Model Pipeline:** A robust classification layer optimized for high precision to minimize false positives in disaster detection.
+---
 
-## 2. Technical Implementation Details
-### Preprocessing Logic
-The pipeline employs a custom cleaning function to handle the linguistic nuances of social media text:
-- **Normalization:** Lowercasing and punctuation removal.
-- **Stopword Filtering:** Removal of non-contributory words to enhance feature density.
+## 📖 Table of Contents
 
-### Model Evaluation
-Performance is measured across multiple metrics, with a primary focus on:
-- **Precision:** Crucial for ensuring that flagged tweets are genuine emergencies.
-- **F1-Score:** Balancing recall and precision for overall model reliability.
+Navigate through the technical specifications of the project:
 
-## 3. How to Use this Repository
-Detailed guides on environment setup, dependency management (`requirements.txt`), and executing the training pipeline can be found in the sidebar.
+### 1. [Preprocessing Pipeline](Preprocessing-Pipeline)
+Learn how raw tweet data is normalized, cleaned of noise (URLs, symbols), and refined for analysis.
+
+### 2. [Model Training Flow](Model-Training-Flow)
+Explore the core architecture, including TF-IDF vectorization strategies and the implementation of the Logistic Regression classifier.
+
+### 3. [Model Performance Results](Model-Performance-Results)
+Review the quantitative success of the pipeline, featuring Precision, Recall, and F1-Score metrics designed for high-reliability detection.
+
+### 4. [Future Work & Optimization](Future-Work-&-Optimization)
+A roadmap for upcoming enhancements, including BERT integration, deep learning transitions, and real-time API deployment.
+
+---
+
+## 🚀 Quick Start Summary
+The primary goal of this repository is to achieve **High-Precision** classification. By prioritizing precision, the system ensures that tweets flagged as disasters are statistically significant, providing a reliable data stream for emergency responders.
+
+> **Note:** For installation steps and dependency management, please refer to the `README.md` on the main repository page.
